@@ -12,10 +12,12 @@
 - title: 'Christmas Holiday'
   date_start: '2026-12-23 08:00'
   date_end: '2027-01-04 12:00'
-  hide: true
-  description: 'Some services will be shut down or be restricted due to Christmas holidays on recommendation of the University of Göttingen/GWDG'
+  description: 'Some services will be shut down or be restricted due to Christmas holidays. We apoligise for the inconvenience.'
   affected:
-    - '/middlewares/aai'
+    - '/middlewares/pdp'
+    - '/middleware/getty'
+    - '/middleware/gnd'
+    - '/services/annotation-sandbox'
 - title: 'DARIAH-DE AAI maintenance'
   date_start: '2026-11-05 17:00'
   date_end: '2026-11-05 19:00'
