@@ -15,8 +15,8 @@
   description: 'Some services will be shut down or be restricted due to Christmas holidays. We apoligise for the inconvenience.'
   affected:
     - '/middlewares/pdp'
-    - '/middleware/getty'
-    - '/middleware/gnd'
+    - '/middlewares/getty'
+    - '/middlewares/gnd'
     - '/services/annotation-sandbox'
 - title: 'DARIAH-DE AAI maintenance'
   date_start: '2026-11-05 17:00'
